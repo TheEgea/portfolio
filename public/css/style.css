@@ -921,3 +921,29 @@ hr {
   }
 }
 
+
+/* Narrow screens: keep the nav and the Background page inside the viewport */
+@media (max-width: 500px) {
+  .hero {
+    margin-top: 4.5rem;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.7rem 1rem;
+  }
+  .nav-links {
+    gap: 1.1rem;
+  }
+  .trayectoria-container {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1rem 0;
+    margin-top: 100px;
+  }
+  .timeline-content {
+    min-width: 0;
+  }
+  .card-header {
+    flex-wrap: wrap;
+  }
+}
